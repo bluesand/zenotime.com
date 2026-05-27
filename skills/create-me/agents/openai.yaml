@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create ME"
+  short_description: "Build and update a personal ME skill"
+  default_prompt: "Use $create-me to build or update my ME.skill from accounts, notes, exports, screenshots, interviews, and attention traces."

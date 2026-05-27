@@ -1,0 +1,4 @@
+interface:
+  display_name: "ME"
+  short_description: "Personal attention clone and interview guide"
+  default_prompt: "Use $me to summarize my attention, judge whether information is worth tracking, or continue a life interview from my personal profile."

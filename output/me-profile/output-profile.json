@@ -1,0 +1,165 @@
+{
+  "profile_version": "v0.1-private-preview",
+  "updated_at": "2026-05-27",
+  "visibility": "private",
+  "identity": {
+    "display_name": "ONE",
+    "aliases": ["蓝雪沙", "听雨问禅", "Wander"],
+    "headline": "Personal attention system builder",
+    "one_liner": "理解世界，重建自己，把理解转成系统和产品。",
+    "location": "Beijing / Online"
+  },
+  "core_summary": "当前证据显示，ONE 的长期主线是从早期文学、音乐、武侠、古风、孤独和自我叙事，逐步迁移到哲学、逻辑、概率、AI、Agent、SEO/GEO、内容分发、知识库和个人产品化。ME.skill 是这条路径的一个产物：把分散的账号、笔记、兴趣和访谈沉淀成可调用的注意力参考体。",
+  "mbti_hypothesis": {
+    "type": "INTP core with strong INTJ-like training",
+    "confidence": "medium",
+    "note": "This is a behavioral hypothesis, not a formal assessment."
+  },
+  "confidence": {
+    "high": [
+      "长期关注哲学、逻辑、概率、判断质量、AI 和系统构建。",
+      "内容消费不是纯娱乐，常被转化为笔记、框架、产品想法或 skill。",
+      "审美底色包含古风、武侠/仙侠、史诗音乐、孤独、命运和修行感。"
+    ],
+    "medium": [
+      "人格底层更接近 INTP，但近年显著训练目标、执行、文档和产品化。",
+      "自我负责和自救是重要驱动力之一。",
+      "当前阶段的核心产出方向是 AI native 的个人操作系统和内容/知识产品。"
+    ],
+    "low": [
+      "具体生活事件、关系经历、职业关键节点尚未系统访谈。",
+      "很多平台资料仍停留在截图或可见片段，需要导出文本增强证据。"
+    ]
+  },
+  "themes": [
+    {
+      "name": "World Modeling",
+      "summary": "用哲学、逻辑、概率、科学、语言、意识和 AI 理解世界如何运行。",
+      "evidence": ["得到哲学/概率/逻辑笔记", "小报童 ONEVIEW", "豆瓣读书", "flomo 原则笔记"],
+      "confidence": "high"
+    },
+    {
+      "name": "Judgment Quality",
+      "summary": "强调事实和观点区分、因果和条件、验证、成本、规则和结果质量。",
+      "evidence": ["flomo: 结果质量优先", "得到: 刘嘉概率论、脑熵、形式逻辑", "笔记: 区分事实和观点"],
+      "confidence": "high"
+    },
+    {
+      "name": "Self-Rescue",
+      "summary": "从孤独、责任、自救、No one is coming 中建立行动哲学。",
+      "evidence": ["flomo: No one is coming", "QQ空间/网易云孤独和命运感", "自救的勇气"],
+      "confidence": "medium"
+    },
+    {
+      "name": "System Construction",
+      "summary": "自然把问题拆为框架、目标、任务、知识库、脚手架、自动化、skill 和产品模块。",
+      "evidence": ["flomo Product/skill 标签", "SEO/GEO 脚手架", "ME.skill/create-me.skill"],
+      "confidence": "high"
+    },
+    {
+      "name": "Aesthetic Ground",
+      "summary": "古风、武侠、仙侠、神话、史诗配乐和游戏世界提供精神底色。",
+      "evidence": ["网易云歌单", "黑神话/仙剑/古剑", "QQ空间武侠/禅意文本", "豆瓣早期签名"],
+      "confidence": "high"
+    }
+  ],
+  "attention_filters": [
+    {
+      "name": "Judgment",
+      "description": "是否提升判断质量：逻辑、概率、因果、决策、真相。",
+      "weight": 5
+    },
+    {
+      "name": "System",
+      "description": "是否能转成系统、工具、流程、skill、自动化或产品。",
+      "weight": 5
+    },
+    {
+      "name": "AI Native",
+      "description": "是否连接 AI、Agent、知识库、SEO/GEO、内容分发或一人公司。",
+      "weight": 4
+    },
+    {
+      "name": "Deep Model",
+      "description": "是否补强哲学、语言、科学、意识、学习、认知、复杂系统。",
+      "weight": 4
+    },
+    {
+      "name": "Inner Myth",
+      "description": "是否触发修行、命运、孤独、自救、中国神话/武侠/仙侠、史诗音乐。",
+      "weight": 3
+    }
+  ],
+  "source_layers": [
+    {
+      "name": "Douban / Qzone / Early Weibo",
+      "type": "account",
+      "time_range": "2007-2018 visible fragments",
+      "facts": ["蓝雪沙", "上穷碧落下黄泉，须臾人生空流痴。", "豆瓣加入 2007-10-12", "微博 2323 条"],
+      "signals": ["文学自我", "古风/武侠/禅意", "技术与表达兴趣", "早期审美身份"],
+      "privacy": "private"
+    },
+    {
+      "name": "Xiaobot ONEVIEW",
+      "type": "account",
+      "time_range": "2022-2024 visible",
+      "facts": ["59 posts", "about 41k words", "Keep it simple"],
+      "signals": ["成长思考", "哲学", "因果", "概率", "意识", "知行"],
+      "privacy": "private"
+    },
+    {
+      "name": "Dedao",
+      "type": "reading",
+      "time_range": "current screenshots",
+      "facts": ["电子书 204", "课程 55", "课程笔记 381", "书籍笔记 1253"],
+      "signals": ["哲学", "概率论", "形式逻辑", "脑熵", "超级学习者", "心流", "实践论/矛盾论"],
+      "privacy": "private"
+    },
+    {
+      "name": "Flomo",
+      "type": "notes",
+      "time_range": "2024-2026 visible",
+      "facts": ["687 notes", "82 tags", "1784 days"],
+      "signals": ["Product", "skill", "原则", "文档先行", "行动", "自我负责", "AI 知识库"],
+      "privacy": "private"
+    },
+    {
+      "name": "Music / Games",
+      "type": "music-game",
+      "time_range": "screenshots",
+      "facts": ["网易云累计听歌 14857", "Steam 376.7h", "Switch 180.8h"],
+      "signals": ["Cornfield Chase", "Call of Silence", "黑神话悟空", "宝可梦", "古风/史诗/收集系统"],
+      "privacy": "private"
+    }
+  ],
+  "skills": [
+    "attention-filtering",
+    "life-interview-summary",
+    "personal-profile-generation",
+    "evidence-based-self-modeling",
+    "productization-from-notes"
+  ],
+  "product_directions": [
+    "ME.skill",
+    "create-me.skill",
+    "7-day life interview",
+    "conversation summary hook",
+    "personal attention homepage",
+    "source-layer memory graph",
+    "judgment-quality dashboard"
+  ],
+  "interview_questions": [
+    "什么时候开始意识到判断质量很重要？",
+    "哪些误判或经历让你转向概率、逻辑和哲学？",
+    "自救对你来说是情绪命题、行动命题，还是产品命题？",
+    "Keep it simple 在你的生活和产品里分别意味着什么？",
+    "你最终想建立的是一个产品，还是一个自我修正系统？"
+  ],
+  "open_gaps": [
+    "得到读书笔记导出全文",
+    "flomo 完整导出",
+    "职业和创业经历时间线",
+    "关键关系和家庭经历访谈",
+    "早期 QQ/豆瓣/微博更多原文证据"
+  ]
+}

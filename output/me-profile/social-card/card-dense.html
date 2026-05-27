@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ME.skill Dense Social Card</title>
+  <style>
+    :root {
+      --w: 1080px;
+      --h: 1440px;
+      --bg: #0a0e0e;
+      --paper: #f5f0e5;
+      --muted: rgba(245, 240, 229, 0.72);
+      --line: rgba(245, 240, 229, 0.18);
+      --panel: rgba(13, 19, 19, 0.72);
+      --cyan: #72d4d3;
+      --amber: #d6a45a;
+      --jade: #83b98f;
+      --red: #df756c;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #111;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: 0;
+    }
+
+    .card {
+      width: var(--w);
+      height: var(--h);
+      position: relative;
+      overflow: hidden;
+      color: var(--paper);
+      background: var(--bg);
+      padding: 68px 72px 60px;
+    }
+
+    .bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.55;
+      filter: saturate(0.78) contrast(1.08);
+    }
+
+    .shade {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(10,14,14,0.92), rgba(10,14,14,0.72) 44%, rgba(10,14,14,0.96)),
+        radial-gradient(circle at 50% 20%, rgba(114,212,211,0.16), transparent 34%);
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: grid;
+      grid-template-rows: auto auto 1fr auto;
+      gap: 28px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--cyan);
+      text-transform: uppercase;
+    }
+
+    .version {
+      color: var(--paper);
+      border: 1px solid var(--line);
+      padding: 8px 14px;
+      font-size: 18px;
+      background: rgba(13,19,19,0.72);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 76px;
+      line-height: 1.05;
+      letter-spacing: 0;
+      max-width: 860px;
+    }
+
+    .subtitle {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 30px;
+      line-height: 1.35;
+      max-width: 850px;
+    }
+
+    .not {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .not div {
+      border: 1px solid rgba(223,117,108,0.5);
+      color: #f1b3ad;
+      background: rgba(69, 22, 19, 0.28);
+      padding: 12px 14px;
+      font-size: 22px;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .flow {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      align-content: start;
+    }
+
+    .section {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 22px;
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 22px;
+      min-height: 154px;
+    }
+
+    .label {
+      border-right: 1px solid var(--line);
+      padding-right: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .label b {
+      font-size: 28px;
+      line-height: 1.1;
+      color: var(--paper);
+    }
+
+    .label span {
+      color: var(--cyan);
+      font-size: 18px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .items {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      align-content: center;
+    }
+
+    .item {
+      padding: 12px 14px;
+      background: rgba(245,240,229,0.055);
+      border: 1px solid rgba(245,240,229,0.12);
+      color: var(--paper);
+      font-size: 22px;
+      font-weight: 750;
+      min-height: 58px;
+      display: flex;
+      align-items: center;
+    }
+
+    .item.dim {
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    .arrow {
+      text-align: center;
+      color: var(--amber);
+      font-size: 22px;
+      font-weight: 900;
+      margin: -4px 0;
+    }
+
+    .filters {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 9px;
+    }
+
+    .filter {
+      min-height: 86px;
+      border: 1px solid var(--line);
+      background: rgba(13,19,19,0.72);
+      padding: 12px;
+      display: grid;
+      align-content: center;
+      text-align: center;
+      font-size: 18px;
+      line-height: 1.22;
+      font-weight: 800;
+    }
+
+    .filter:nth-child(1) { color: var(--cyan); }
+    .filter:nth-child(2) { color: var(--amber); }
+    .filter:nth-child(3) { color: var(--jade); }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+    }
+
+    .footnote {
+      color: var(--muted);
+      font-size: 20px;
+      line-height: 1.45;
+    }
+
+    .mark {
+      color: var(--paper);
+      border: 1px solid var(--line);
+      background: rgba(13,19,19,0.78);
+      padding: 13px 18px;
+      font-size: 22px;
+      font-weight: 900;
+    }
+  </style>
+</head>
+<body>
+  <article class="card">
+    <img class="bg" src="assets/me-card-bg.png" alt="" />
+    <div class="shade"></div>
+    <div class="content">
+      <header>
+        <div>ME.skill / Attention Clone</div>
+        <div class="version">v0.1</div>
+      </header>
+
+      <section>
+        <h1>我把自己做成了一个 ME.skill</h1>
+        <p class="subtitle">不是 MBTI，不是简历，不是知识库；而是把个人材料转成 AI 可调用的注意力系统。</p>
+        <div class="not">
+          <div>不是 MBTI</div>
+          <div>不是简历</div>
+          <div>不是知识库</div>
+        </div>
+      </section>
+
+      <main class="flow">
+        <section class="section">
+          <div class="label"><b>输入层</b><span>Sources</span></div>
+          <div class="items">
+            <div class="item">豆瓣 / 微博</div>
+            <div class="item">得到笔记</div>
+            <div class="item">flomo</div>
+            <div class="item dim">网易云</div>
+            <div class="item dim">Steam / Switch</div>
+            <div class="item dim">访谈对话</div>
+          </div>
+        </section>
+
+        <div class="arrow">事实 → 模式 → 推断 → 追问</div>
+
+        <section class="section">
+          <div class="label"><b>分析层</b><span>Model</span></div>
+          <div class="items">
+            <div class="item">长期主题</div>
+            <div class="item">注意力过滤器</div>
+            <div class="item">人格假设</div>
+            <div class="item dim">审美底色</div>
+            <div class="item dim">行动原则</div>
+            <div class="item dim">产品线索</div>
+          </div>
+        </section>
+
+        <div class="arrow">生成可调用的个人画像</div>
+
+        <section class="section">
+          <div class="label"><b>输出层</b><span>Outputs</span></div>
+          <div class="items">
+            <div class="item">ME.skill</div>
+            <div class="item">个人主页</div>
+            <div class="item">小红书卡片</div>
+            <div class="item dim">访谈报告</div>
+            <div class="item dim">JSON 数据</div>
+            <div class="item dim">7日谈流程</div>
+          </div>
+        </section>
+
+        <div class="filters">
+          <div class="filter">判断<br />质量</div>
+          <div class="filter">系统<br />构建</div>
+          <div class="filter">AI<br />Native</div>
+          <div class="filter">哲学逻辑<br />概率</div>
+          <div class="filter">自我<br />修正</div>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footnote">核心句：理解世界，重建自己，把理解转成系统和产品。<br />适合做个人画像、注意力克隆体、访谈 hook 和产品原型。</div>
+        <div class="mark">ONE</div>
+      </footer>
+    </div>
+  </article>
+</body>
+</html>
