@@ -1,0 +1,4 @@
+interface:
+  display_name: "Moon"
+  short_description: "面向 AI 工作流、个人系统和 OPC 的公开 IP"
+  default_prompt: "使用 $moon 为 Moon / iMoonWander 生成公开安全的 bio、帖子、视觉 prompt、内容过滤器或账号定位。"
